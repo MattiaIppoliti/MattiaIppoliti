@@ -6,7 +6,7 @@ Btw, if you're a developer or a team trying to showcase your projects to a bigge
 
 ### Find me around the web 🌎 :
 - Social Networking: [LinkedIn](https://www.linkedin.com/in/MattiaIppoliti/)
-- Personal Website: [Website](https://mattiaippoliti.pages.dev/)
+- Personal Website: [Website](https://mattia.app/)
 
 ```js
 const mattia = {
