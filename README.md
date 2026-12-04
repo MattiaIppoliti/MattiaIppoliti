@@ -2,7 +2,10 @@
 
 Ciao! I’m Mattia Ippoliti, a software engineer based in Rome, Italy. I work on AI development and adoption at [Luiss Guido Carli](https://www.luiss.it/en/university/governance/staff).
 
-I have a master’s degree in Software Engineering and a second-level master’s in Quantum Computing. My [portfolio and project case studies](https://mattiaippoliti.github.io/mattia.app/about/) and [ORCID research profile](https://orcid.org/0009-0005-9430-2353) cover my engineering and research work.
+I have a master’s degree in Software Engineering and a second-level master’s in Quantum Computing. I co-authored [Quantum Amplitude Loading for Rainbow Options Pricing](https://arxiv.org/abs/2402.05574). My publications are linked from [ORCID](https://orcid.org/0009-0005-9430-2353).
+
+- [Profilo in italiano](https://mattiaippoliti.github.io/mattia.app/it/)
+- [Portfolio and project case studies](https://mattiaippoliti.github.io/mattia.app/work/)
 
 ```js
 const mattia = {
