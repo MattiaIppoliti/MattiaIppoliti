@@ -1,4 +1,8 @@
-# Ciao! 👋, I'm Mattia Ippoliti
+# Mattia Ippoliti | Software Engineer
+
+Ciao! I’m Mattia Ippoliti, a software engineer based in Rome, Italy. I work on AI development and adoption at [Luiss Guido Carli](https://www.luiss.it/en/university/governance/staff).
+
+I have a master’s degree in Software Engineering and a second-level master’s in Quantum Computing. My [portfolio and project case studies](https://mattiaippoliti.github.io/mattia.app/about/) and [ORCID research profile](https://orcid.org/0009-0005-9430-2353) cover my engineering and research work.
 
 ```js
 const mattia = {
