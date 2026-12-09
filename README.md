@@ -1,6 +1,6 @@
 # Mattia Ippoliti | Software Engineer
 
-Ciao! I’m Mattia Ippoliti, a software engineer based in Rome, Italy. I work on AI development and adoption at [Luiss Guido Carli](https://www.luiss.it/en/university/governance/staff).
+Ciao! I’m Mattia Ippoliti, a software engineer based in Rome, Italy. I work as a Senior Forward Deployed Engineer at [Salesforce](https://www.salesforce.com).
 
 I have a master’s degree in Software Engineering and a second-level master’s in Quantum Computing. I co-authored [Quantum Amplitude Loading for Rainbow Options Pricing](https://arxiv.org/abs/2402.05574). My publications are linked from [ORCID](https://orcid.org/0009-0005-9430-2353).
 
@@ -9,7 +9,7 @@ I have a master’s degree in Software Engineering and a second-level master’s
 
 ```js
 const mattia = {
- current_work: "Luiss",
+ current_work: "Salesforce",
  askMeAbout: ["Artificial Intelligence", "App dev", "Web dev", "Tech"],
  languages: ["Python", "Sql", "Bash Scripting", "Html", "Css", "JavaScript", "Typescript", "C/C++"],
  technologies: {
@@ -19,7 +19,7 @@ const mattia = {
      },
      frontEnd: ["React", "Next.js"],
      mobileApp: ["Swift"],
-     database: ["Mongo","MySql", "PostgreeSQL", "SQL Server", "BigQuery"],  
+     database: ["Mongo","MySql", "PostgresSQL", "SQL Server", "BigQuery"],  
      devOps: ["Docker", "Openshift", "Jenkins", "Splunk", "Grafana", "SonarQube"],
      bi: ["Tableau", "Qlik", "PowerBI"],
  },
