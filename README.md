@@ -4,9 +4,6 @@ Ciao! I’m Mattia Ippoliti, a software engineer based in Rome, Italy. I work as
 
 I have a master’s degree in Software Engineering and a second-level master’s in Quantum Computing. I co-authored [Quantum Amplitude Loading for Rainbow Options Pricing](https://arxiv.org/abs/2402.05574). My publications are linked from [ORCID](https://orcid.org/0009-0005-9430-2353).
 
-- [Profilo in italiano](https://mattiaippoliti.github.io/mattia.app/it/)
-- [Portfolio and project case studies](https://mattiaippoliti.github.io/mattia.app/work/)
-
 ```js
 const mattia = {
  current_work: "Salesforce",
